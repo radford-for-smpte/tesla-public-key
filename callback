@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Tesla Authorization Callback</h2>
+<script>
+document.body.innerHTML =
+  '<pre>' + window.location.search + '</pre>';
+</script>
+</body>
+</html>
